@@ -1,18 +1,18 @@
 This project is planned to be a password generator according to information user input.
 ## Tech Stack:
-* Frontend:
+* Frontend: 
 jQuery
 javascript
 CSS3
 Flexbox
-* Backend:
+* Backend: 
 Nodejs
 Express
-* QA
+* QA: 
 Mocha
 Chai
 Request
-* Project
+* Project: 
 Docker
 Kubernate
 Vultr
